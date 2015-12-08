@@ -30,6 +30,7 @@ Todo
 
 * testing
     - Shared Cache
+    - https://github.com/python/cpython/blob/master/Lib/test/test_functools.py
 * implementation
     - C version of Shared Cache
     - Python version of Cache By Condition
