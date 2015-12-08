@@ -24,3 +24,13 @@ Shared Cache
 
 Cache By Condition
 ========================================
+
+Todo
+========================================
+
+* testing
+    - Shared Cache
+* implementation
+    - C version of Shared Cache
+    - Python version of Cache By Condition
+    - C version of Cache By Condition
