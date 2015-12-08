@@ -1,3 +1,6 @@
+Shared Cache
+========================================
+
 .. code-block:: python
 
     from functools import lru_cache
@@ -17,3 +20,7 @@
     if __name__ == '__main__':
         g(1, 1)
         f(1, 1)     # has cache
+
+
+Cache By Condition
+========================================
