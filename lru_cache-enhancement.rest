@@ -30,8 +30,17 @@ Todo
 
 * testing
     - Shared Cache
-    - https://github.com/python/cpython/blob/master/Lib/test/test_functools.py
+    - Python part : https://github.com/python/cpython/blob/master/Lib/test
+/test_functools.py
+    - C part
 * implementation
     - C version of Shared Cache
+* others
+    - `sqlitedict <https://github.com/piskvorky/sqlitedict>`_ to save at database
+
+Done
+========================================
+
+* implementation
     - Python version of Cache By Condition
     - C version of Cache By Condition
