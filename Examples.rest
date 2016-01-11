@@ -32,15 +32,12 @@ Save lru_cache by pickle :
         print("call function", args, kwargs)
         return 42
 
+    func(123)
+    func(234)
+    func(345)
+    func(int(input()))
 
-    if __name__ == '__main__':
-
-        func(123)
-        func(234)
-        func(345)
-        func(int(input()))
-
-        store_cache()
+    store_cache()
 
 use OrderedDict :
 
