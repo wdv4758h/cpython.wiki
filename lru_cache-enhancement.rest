@@ -33,7 +33,8 @@ Todo
     - Python part : https://github.com/python/cpython/blob/master/Lib/test/test_functools.py
     - C part
 * implementation
-    - C version of Shared Cache
+    - Python version of Cache By Condition
+    - C version of Cache By Condition
 * others
     - `sqlitedict <https://github.com/piskvorky/sqlitedict>`_ to save at database
 
@@ -41,5 +42,5 @@ Done
 ========================================
 
 * implementation
-    - Python version of Cache By Condition
-    - C version of Cache By Condition
+    - Python version of Shared Cache
+    - C version of Shared Cache
